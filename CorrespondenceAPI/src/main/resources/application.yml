@@ -1,0 +1,30 @@
+server:
+  port: 9096
+
+spring:
+  application:
+    name: CorrespondenceAPi
+
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/jrtp701-ish-db
+    username: root
+    password: root
+
+  jpa:
+    show-sql: true
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: update
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: praneeethsai16@gmail.com
+    password: obevwblzwssgmece   # App password (without spaces)
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
